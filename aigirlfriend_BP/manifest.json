@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "AI Girlfriend",
+    "description": "Adds a companion mob that follows you and chats with you through the chat.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "uuid-placeholder",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "version": "1.0.0",
+      "dependencies": [
+        {
+          "module_name": "@minecraft/server",
+          "version": "2.9.0"
+        }
+      ]
+    }
+  ]
+}
